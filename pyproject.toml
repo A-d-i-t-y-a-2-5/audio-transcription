@@ -1,0 +1,10 @@
+[project]
+name = "audio-transcription"
+version = "0.1.0"
+description = "Transcribe audio files using LLMs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "qwen-asr>=0.0.6",
+    "setuptools>=81.0.0",
+]
